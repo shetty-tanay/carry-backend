@@ -1,0 +1,16 @@
+{
+  "name": "carry-backend",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Tanay Shetty",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}
